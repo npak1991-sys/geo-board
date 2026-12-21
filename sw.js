@@ -1,6 +1,6 @@
 // لوحة الرسم الهندسي — يعمل بدون إنترنت بعد أول فتح
 // Network first, so every update you upload to GitHub reaches students immediately.
-const CACHE = 'geo-board-v8';
+const CACHE = 'geo-board-v9';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon.svg', './icon-32.png', './icon-180.png', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
 self.addEventListener('install', e => {
